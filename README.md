@@ -4,7 +4,7 @@
 
 AI-powered translation bridging Kenya's language divide: Swahili ↔ English, with support for Kikuyu, Dholuo, Kamba, and Luo. Built for civic documents, financial communications, health information, and everyday use.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tafsiriai.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tafsirihii.streamlit.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## The Problem
